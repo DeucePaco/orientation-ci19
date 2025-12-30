@@ -113,7 +113,7 @@ const mockUniversities: MockUniversity[] = [
     programCount: 5,
     isVerified: true,
     description: "Institution universitaire publique offrant une large gamme de formations dans les domaines des sciences, lettres et droit.",
-    imageUrl: "/IIPEA.jpg",
+    imageUrl: "/IIPEA.png",
     domain: ["Sciences", "Lettres", "Droit"],
     isFavorite: false,
   },
@@ -126,7 +126,7 @@ const mockUniversities: MockUniversity[] = [
     isVerified: true,
     description:
       "Institut axé sur les technologies de l’information, l’entrepreneuriat et l’innovation, avec une forte ouverture internationale.",
-    imageUrl: "/IIT.jpg",
+    imageUrl: "/IIT.png",
     domain: ["Informatique", "Data Science", "Entrepreneuriat"],
     isFavorite: false,
   },
@@ -139,7 +139,7 @@ const mockUniversities: MockUniversity[] = [
     isVerified: true,
     description:
       "Université publique située à Man, offrant des formations en sciences, ingénierie, gestion et environnement.",
-    imageUrl: "/UNIV_MAN.jpg",
+    imageUrl: "/U-MAN.png",
     domain: ["Sciences", "Ingénierie", "Économie", "Environnement"],
     isFavorite: false,
   },
